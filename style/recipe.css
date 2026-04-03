@@ -1,0 +1,185 @@
+.rezeptbild {
+
+    width: 100%;
+    max-height: 300px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+    align-self: center;
+}
+
+.content {
+    margin: 0;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.hero {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.icon {
+    width: 20px;   /* oder z. B. 24px, 32px */
+    height: 20px;
+    vertical-align: middle; /* optional: richtet es schöner zum Text aus */
+    margin-right: 6px;      /* optional: etwas Abstand zum Text */
+  }
+
+  .time  {
+        display: inline-flex;
+        align-items: flex-start;
+        gap: 6px;
+        background-color: #f0f0f0;      /* hellgrau */
+        border: 1px solid #ccc;         /* graue Umrandung */
+        border-radius: 20px;            /* runde Ecken */
+        padding: 6px 12px;
+        font-size: 14px;
+        color: #333;
+        font-family: Arial, sans-serif;
+        
+      }
+
+
+.zutaten-titel {
+    font-size: 18px;
+    font-weight: normal;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  
+  .portionen-input {
+    width: 50px;
+    padding: 5px;
+    font-size: 16px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #f9f9f9;
+    color: #333;
+  }
+  
+  .portionen-button {
+    padding: 6px 12px;
+    background-color: #0d7301;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+  }
+  
+  .portionen-button:hover {
+    background-color: #0b5d01;
+  }
+
+  .zutatenliste {
+    width: 100%;
+  }
+
+  .zutaten-liste {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .zutaten-liste li {
+    padding: 10px 14px;
+    margin-bottom: 4px;         /* kleiner Abstand für Lesbarkeit */
+    font-size: 16px;
+    color: #333;
+    background-color: transparent; /* Standard: weißer Hintergrund */
+  }
+  
+  /* Nur jede zweite Zeile leicht grau */
+  .zutaten-liste li:nth-child(odd) {
+    background-color: #f5f5f5; /* ganz dezentes Grau */
+  }
+  
+  /* Optional: Hover-Effekt */
+  .zutaten-liste li:hover {
+    background-color: #eaeaea;
+  }
+
+.meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+    margin-bottom: 24px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.rezeptbild {
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.rezeptbild:hover {
+    transform: scale(1.01);
+}
+
+.zubereitung p {
+    line-height: 1.6;
+    font-size: 16px;
+    color: #222;
+    margin-top: 16px;
+}
+
+.autor {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    padding: 16px;
+    border-top: 1px solid #ccc;
+    width: 100%;
+}
+
+.autor-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 8px;
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #0d7301;
+}
+
+@media (max-width: 370px){
+  .time {
+    margin-top: 8px;
+  }
+}
+
+
+/** Sticky Footer**/
+
+@media (min-height: 1630px) {
+  footer {
+    position: fixed;
+    bottom: 0;
+  }
+  body {
+    margin-bottom: 110px;
+  }
+}

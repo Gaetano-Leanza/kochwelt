@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./../style/main.css" />
+    <link rel="stylesheet" href="./../style/recipe.css" />
+    <title>Kochwelt</title>
+</head>
+
+<body>
+
+
+  <header class="header">
+    <div class="header-width">
+      <a href="../index.html">
+        <img src="./../img/logo.png" alt="Kochwelt Logo" class="logo">
+      </a>
+        <nav class="nav">
+            <div class="burger-container">
+                <div class="burger-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+
+          <div class="nav-container">
+            <div class="nav-links">
+                <a class="navlink" href="../index.html">Start</a>
+                <a class="navlink" href="../rezepte/marmorkuchen.html">Rezept des Tages</a>
+                <a class="navlink" href="../sites/kontakt.html">Kontakt</a>
+                <a class="navlink" href="../sites/impressum.html">Impressum</a>
+            </div>
+        </div>  
+        </nav>
+        </div>
+    </header>
+
+
+<main>
+    <section class="hero content">
+      <h2>Subway Cookies</h2>
+      <img src="./../img/cookies.jpg" alt="Cookies" class="rezeptbild" />
+      
+      <div class="meta">
+        <div class="time">
+          <img src="./../img/icons/clock-regular.svg" alt="" class="icon"> 15 Min.
+        </div>
+        <div class="time">
+          <img src="./../img/icons/brain-solid.svg" alt="" class="icon"> simple
+        </div>
+        <div class="time">
+          <img src="./../img/icons/calendar-alt-regular.svg" alt="" class="icon"> 13.04.2025
+        </div>
+      </div>
+    </section>
+  
+    <!-- Zutatenliste -->
+    <section class="zutatenliste content">
+      <h3>
+        Zutaten für
+        <input type="number" value="4" min="1" class="portionen-input" id="portionenInput" />
+        <button class="portionen-button" id="portionenButton">Portionen</button>
+      </h3>
+    
+      <ul class="zutaten-liste">
+        <li><span class="menge" data-basis="125">125</span> g Butter (weich, nicht flüssig!)</li>
+        <li><span class="menge" data-basis="100">100</span> g brauner Zucker</li>
+        <li><span class="menge" data-basis="50">50</span> g weißer Zucker</li>
+        <li><span class="menge" data-basis="1">1</span> Ei (Größe M)</li>
+        <li><span class="menge" data-basis="1">1</span> TL Vanilleextrakt</li>
+        <li><span class="menge" data-basis="200">200</span> g Mehl</li>
+        <li><span class="menge" data-basis="0.5">½</span> TL Natron (kein Backpulver!)</li>
+        <li><span class="menge" data-basis="1">1</span> Prise Salz</li>
+        <li><span class="menge" data-basis="175">175</span> g Chocolate Chips (Zartbitter oder Vollmilch – oder gemischt)</li>
+      </ul>
+    </section>
+  
+    <!-- Zubereitung -->
+    <section class="zubereitung content">
+      <h3>Zubereitung</h3>
+      <div class="zeit-info">
+        <div class="time">
+          <img src="./../img/icons/clock-regular.svg" alt="" class="icon"> 15 Min.
+        </div>
+        <div class="time">
+          <img src="./../img/icons/clock-regular.svg" alt="" class="icon"> Gesamtzeit 15 Min.
+        </div>          
+      </div>
+  
+      <p>
+        Den Ofen auf 170 °C Ober-/Unterhitze vorheizen. Keine Umluft verwenden, da die Cookies sonst zu knusprig werden.
+        Die Butter mit dem Zucker 2–3 Minuten cremig schlagen. Danach das Ei und den Vanilleextrakt einrühren.
+        Mehl, Natron und Salz separat vermischen und zugeben. Chocolate Chips unterheben.
+        Walnussgroße Kugeln formen, auf ein Backblech geben (nicht platt drücken!) und 10–12 Minuten backen.
+        Nach dem Backen 5 Minuten ruhen lassen, dann auf ein Gitter setzen und abkühlen lassen.
+      </p>
+    </section>
+  
+    <!-- Autor -->
+    <section class="autor content">
+      <h4>Rezept erstellt von</h4>
+      <div class="autor-info">
+        <img src="./../img/tony.jpg" alt="Profilbild" class="avatar" />
+        <span>Marc</span>
+      </div>
+    </section>
+  </main>
+
+</body>
+  <footer>
+    <div class="foot-wrapper">
+        <div class="foot-left">
+          <a class="footer-icon hide-mobile-805" href="#"><img src="./../img/logo-white.png" alt="Kochwelt Logo" class="logo"></a>
+          <a class="footer-icon hide-desktop-805" href="#"><img src="./../img/logo_small-white.png" alt="Kochwelt Logo" class="logo"></a>
+        </div>
+        <div class="foot-middle">
+            <p>© 2025 Kochwelt. <br class="hide-desktop-805"> Alle Rechte vorbehalten.</p>
+            <p class="hide-mobile"><a href="./../sites/impressum.html" class="footer-href hide-mobile"> Impressum </a> | <a href="./../sites/datenschutz.html" class="footer-href hide-mobile"> Datenschutz </a></p>
+        </div>
+        <div class="foot-right">
+          <div class="social-media">
+            <a class="footer-icon" href="https://facebook.com"><img src="./../img/icons/facebook_white.png" alt="Facebook"></a>
+            <a class="footer-icon" href="https://instagram.com"><img src="./../img/icons/instagram_white.png" alt="Instagram"></a>
+            <a class="footer-icon" href="https://x.com"><img src="./../img/icons/twitter_white.png" alt="Twitter"></a>
+        </div>
+        <div class="mobile-foot"><a href="./../sites/impressum.html" class="footer-href hide-desktop"> Impressum </a><a href="./../sites/datenschutz.html" class="footer-href hide-desktop"> Datenschutz </a></div>
+    </div>
+    </div>
+</footer>
+
+<script src="../script.js"></script>
+
+
+</html>

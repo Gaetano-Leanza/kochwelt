@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./../style/main.css" />
+    <link rel="stylesheet" href="./../style/sites.css" />
+    <title>Kochwelt - Kontakt</title>
+</head>
+
+<body>
+
+
+    <header class="header">
+        <div class="header-width">
+            <a href="../index.html">
+            <img src="./../img/logo.png" alt="Kochwelt Logo" class="logo">
+        </a>
+            <nav class="nav">
+                <div class="burger-container">
+                    <div class="burger-menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+
+                <div class="nav-container">
+                    <div class="nav-links">
+                        <a class="navlink" href="../index.html">Start</a>
+                        <a class="navlink" href="../rezepte/marmorkuchen.html">Rezept des Tages</a>
+                        <a class="navlink actual-site" href="../sites/kontakt.html">Kontakt</a>
+                        <a class="navlink" href="../sites/impressum.html">Impressum</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <body>
+        <div class="contact-container">
+        <form onsubmit="sendMail(event)" method="POST">
+            <label class="flex-row">Your email:
+                <input class="w-50" type="email" name="email" required>
+            </label>
+            <label class="flex-row">
+                Your message:
+                <textarea class="w-50" name="message" required></textarea>
+            </label>
+            <!-- your other form fields go here -->
+            <button class="recipe-button" type="submit">Send</button>
+        </form>
+        </div>
+    </body>
+
+
+    <footer class="foot-bottom">
+        <div class="foot-wrapper">
+            <div class="foot-left">
+                <a class="footer-icon hide-mobile-805" href="#"><img src="./../img/logo-white.png" alt="Kochwelt Logo"
+                        class="logo"></a>
+                <a class="footer-icon hide-desktop-805" href="#"><img src="./../img/logo_small-white.png"
+                        alt="Kochwelt Logo" class="logo"></a>
+            </div>
+            <div class="foot-middle">
+                <p>© 2025 Kochwelt. <br class="hide-desktop-805"> Alle Rechte vorbehalten.</p>
+                <p class="hide-mobile"><a href="./../sites/impressum.html" class="footer-href hide-mobile"> Impressum
+                    </a> | <a href="./../sites/datenschutz.html" class="footer-href hide-mobile"> Datenschutz </a></p>
+            </div>
+            <div class="foot-right">
+                <div class="social-media">
+                    <a class="footer-icon" href="https://facebook.com"><img src="./../img/icons/facebook_white.png"
+                            alt="Facebook"></a>
+                    <a class="footer-icon" href="https://instagram.com"><img src="./../img/icons/instagram_white.png"
+                            alt="Instagram"></a>
+                    <a class="footer-icon" href="https://x.com"><img src="./../img/icons/twitter_white.png"
+                            alt="Twitter"></a>
+                </div>
+                <div class="mobile-foot"><a href="./../sites/impressum.html" class="footer-href hide-desktop"> Impressum
+                    </a><a href="./../sites/datenschutz.html" class="footer-href hide-desktop"> Datenschutz </a></div>
+            </div>
+        </div>
+    </footer>
+    <script src="../script.js"></script>
